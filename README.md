@@ -211,11 +211,10 @@ Playground mở ở chế độ Temporary chat trước khi gửi ý tưởng
 <img width="1080" height="2400" alt="05e-danh-sach-sau-khi-them" src="https://github.com/user-attachments/assets/e10e87cc-b84b-4531-9fb1-dafb4086365d" />
 
 
-### 05f-tim-kiem
+### **Tìm kiếm** từ khóa "Linux": chỉ còn đúng bài tập vừa thêm
 
-**Tìm kiếm** từ khóa "Linux": chỉ còn đúng bài tập vừa thêm
+<img width="1080" height="2400" alt="05f-tim-kiem" src="https://github.com/user-attachments/assets/20ac5556-5ea1-4050-bc77-ad2ea452400a" />
 
-<img src="images/05f-tim-kiem.png" width="300" alt="05f-tim-kiem">
 
 ### Form **Chỉnh sửa bài tập**: đổi tên thành "Bao cao thuc hanh Linux - ban 2", đổi độ ưu tiên sang Trung bình
 
