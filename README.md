@@ -146,84 +146,67 @@ nhatky.md                                     # Nhật ký 4 bước: ý tưởn
 - **Lớp:** K59KTP
 - **Học phần:** Phát triển ứng dụng trên thiết bị di động (Android) — TEE0419 — Lớp 59KMT
 - **Bài tập:** Bài tập số 2 — Vibe coding ứng dụng Android với AI Studio
-- **Nhật ký thực hiện:** [nhatky.md](nhatky.md)
+- **Nhật ký thực hiện:** REAMDE.md)
 
 ---
 
 ## 8. Hình ảnh minh họa
 
-### 01-y-tuong-prompt
+### Google AI Studio Playground: AI trả lời bằng prompt hoàn chỉnh (Gemini Hydrogen, Thinking level High)
 
-Google AI Studio Playground: AI trả lời bằng prompt hoàn chỉnh (Gemini Hydrogen, Thinking level High)
+<img width="1645" height="936" alt="01-y-tuong-prompt" src="https://github.com/user-attachments/assets/f76b9ecb-dbaa-4b7a-850a-1374fc8dc47d" />
 
-<img width="1899" height="939" alt="01-y-tuong-prompt" src="https://github.com/user-attachments/assets/672d5752-5365-441c-8bf2-756a59605af9" />
 
 ### 01a-playground-temporary-chat
 
 Playground mở ở chế độ Temporary chat trước khi gửi ý tưởng
 
-<img width="1899" height="939" alt="01a-playground-temporary-chat" src="https://github.com/user-attachments/assets/0c579ab1-8d9e-4898-aed3-5852cadbd131" />
+<img width="1655" height="939" alt="01a-playground-temporary-chat" src="https://github.com/user-attachments/assets/3608a5ef-8e2b-4356-9639-98b1f0cb1097" />
 
 
-### 01b-prompt-da-mo-rong
 
-Khung prompt hoàn chỉnh được mở rộng trong Playground
+### Khung prompt hoàn chỉnh được mở rộng trong Playground
 
-<img width="1899" height="939" alt="01b-prompt-da-mo-rong" src="https://github.com/user-attachments/assets/4465fe00-2475-41cc-8a54-f451843e5413" />
+<img width="1651" height="939" alt="01b-prompt-da-mo-rong" src="https://github.com/user-attachments/assets/3d84fda2-51f1-4980-a847-7154d46bb72c" />
 
 
-### 02-aistudio-sinh-code
 
-AI Studio Build: Gemini Helium chạy 4m 51s, sinh xong dự án kèm preview ứng dụng "Sổ Đầu Bài"
+### AI Studio Build: Gemini Helium chạy 4m 51s, sinh xong dự án kèm preview ứng dụng "Sổ Đầu Bài"
 
 <img width="1899" height="939" alt="02-aistudio-sinh-code" src="https://github.com/user-attachments/assets/f9271e54-76c3-4878-ae79-e6689c11b055" />
 
 
-### 02b-aistudio-code
-
-Tab Code của AI Studio: cây tệp dự án, `metadata.json`, `ic_launcher_foreground.xml` và mã nguồn Kotlin
+### Tab Code của AI Studio: cây tệp dự án, `metadata.json`, `ic_launcher_foreground.xml` và mã nguồn Kotlin
 
 <img width="1899" height="939" alt="02b-aistudio-code" src="https://github.com/user-attachments/assets/36b35d4d-0f23-4ae6-a3c9-f73230fc0c19" />
 
 
-### 04-android-studio-build
-
-Android Studio build APK thành công
+### Android Studio build APK thành công
 
 <img width="1920" height="1080" alt="04-android-studio-build" src="https://github.com/user-attachments/assets/094e7b15-d7e5-4aa1-b6fa-9282da0594fa" />
 
 
-### 05-app-chay-tren-dien-thoai
-
-Ứng dụng chạy trên máy ảo Android
+### Ứng dụng chạy trên máy ảo Android
 
 <img width="1920" height="1080" alt="05-app-chay-tren-dien-thoai" src="https://github.com/user-attachments/assets/847594e0-8736-473c-9d32-37d2fdd5b291" />
 
 
-### 05b-app-tong-quan
-
-Màn hình **Bài tập** lần mở đầu: 9 bài tập mẫu, tổng quan 9 / 2 / 5 / 1, tiến độ 22%, nhóm *Quá hạn* và *Hôm nay*
+### Màn hình **Bài tập** lần mở đầu: 9 bài tập mẫu, tổng quan 9 / 2 / 5 / 1, tiến độ 22%, nhóm *Quá hạn* và *Hôm nay*
 
 <img width="1080" height="2400" alt="05b-app-tong-quan" src="https://github.com/user-attachments/assets/075fa3fd-f4f9-470d-9159-3cbd8bdd7e53" />
 
 
-### 05c-app-thong-ke
-
-Màn hình **Thống kê học tập**: tỷ lệ hoàn thành 33%, phân bố theo trạng thái, biểu đồ cột ngang theo môn học
+### Màn hình **Thống kê học tập**: tỷ lệ hoàn thành 33%, phân bố theo trạng thái, biểu đồ cột ngang theo môn học
 
 <img width="1080" height="2400" alt="05c-app-thong-ke" src="https://github.com/user-attachments/assets/2f7c1e86-4fd4-4a38-89ba-8e08975351dd" />
 
 
-### 05d-them-bai-tap
-
-Form **Thêm bài tập mới** đã điền đủ: "Bao cao thuc hanh Linux", môn "He dieu hanh", ưu tiên Cao, trạng thái Đang làm, hạn 31/12/2026 • 23:59
+### Form **Thêm bài tập mới** đã điền đủ: "Bao cao thuc hanh Linux", môn "He dieu hanh", ưu tiên Cao, trạng thái Đang làm, hạn 31/12/2026 • 23:59
 
 <img width="1080" height="2400" alt="05d-them-bai-tap" src="https://github.com/user-attachments/assets/9cf85352-b227-4bb7-93d9-f2dd07b8014e" />
 
 
-### 05e-danh-sach-sau-khi-them
-
-Danh sách sau khi lưu: bài tập mới nằm trong nhóm *Ngày mai* (2 bài) và nhóm *7 ngày tới* (3 bài)
+### Danh sách sau khi lưu: bài tập mới nằm trong nhóm *Ngày mai* (2 bài) và nhóm *7 ngày tới* (3 bài)
 
 <img width="1080" height="2400" alt="05e-danh-sach-sau-khi-them" src="https://github.com/user-attachments/assets/e10e87cc-b84b-4531-9fb1-dafb4086365d" />
 
@@ -234,58 +217,42 @@ Danh sách sau khi lưu: bài tập mới nằm trong nhóm *Ngày mai* (2 bài)
 
 <img src="images/05f-tim-kiem.png" width="300" alt="05f-tim-kiem">
 
-### 05g-chinh-sua-bai-tap
-
-Form **Chỉnh sửa bài tập**: đổi tên thành "Bao cao thuc hanh Linux - ban 2", đổi độ ưu tiên sang Trung bình
+### Form **Chỉnh sửa bài tập**: đổi tên thành "Bao cao thuc hanh Linux - ban 2", đổi độ ưu tiên sang Trung bình
 
 <img width="1080" height="2400" alt="05f-tim-kiem" src="https://github.com/user-attachments/assets/1d5b8406-552a-43ef-a739-14e01da05fc6" />
 
 
-### 05h-xac-nhan-xoa
-
-Hộp thoại **xác nhận xóa** bài tập kèm hai nút Hủy / Xóa
+### Hộp thoại **xác nhận xóa** bài tập kèm hai nút Hủy / Xóa
 
 <img width="1080" height="2400" alt="05h-xac-nhan-xoa" src="https://github.com/user-attachments/assets/236be1f5-99d6-49b1-be2e-b2ccc3de5f81" />
 
 
-### 05i-thong-ke-7-ngay-toi
-
-Phần dưới màn hình Thống kê: đủ 9 môn học và thẻ *Sắp đến hạn trong 7 ngày tới*
+### Phần dưới màn hình Thống kê: đủ 9 môn học và thẻ *Sắp đến hạn trong 7 ngày tới*
 
 <img width="1080" height="2400" alt="05i-thong-ke-7-ngay-toi" src="https://github.com/user-attachments/assets/19536005-3b9c-4fe6-9718-a9c5d9011f15" />
 
 
-### 05j-hoan-thanh-nhanh
-
-Sau khi bấm nút tròn đánh dấu hoàn thành nhanh: tổng quan cập nhật 10 / 3 / 6 / 0, tiến độ 30%
+### Sau khi bấm nút tròn đánh dấu hoàn thành nhanh: tổng quan cập nhật 10 / 3 / 6 / 0, tiến độ 30%
 
 <img width="1080" height="2400" alt="05j-hoan-thanh-nhanh" src="https://github.com/user-attachments/assets/3100ea6b-fbcd-4385-b5c9-b2832b4793a3" />
 
 
-### 05k-loc-dang-lam
-
-**Lọc trạng thái** "Đang làm": danh sách chỉ hiển thị các bài đang thực hiện
+### **Lọc trạng thái** "Đang làm": danh sách chỉ hiển thị các bài đang thực hiện
 
 <img width="1080" height="2400" alt="05k-loc-dang-lam" src="https://github.com/user-attachments/assets/d3e252a0-f015-4827-84a1-4e5cd64f690a" />
 
 
-### 05l-loc-da-xong
-
-**Lọc trạng thái** "Đã xong": nhóm *Đã xong (trước đó)* với 3 bài
+### **Lọc trạng thái** "Đã xong": nhóm *Đã xong (trước đó)* với 3 bài
 
 <img width="1080" height="2400" alt="05l-loc-da-xong" src="https://github.com/user-attachments/assets/a1df7e22-56fb-40f3-9376-cc02d1cf0133" />
 
 
-### 05m-kiem-tra-du-lieu-bat-buoc
-
-Kiểm tra dữ liệu bắt buộc khi bỏ trống Tên bài tập / Môn học
+### Kiểm tra dữ liệu bắt buộc khi bỏ trống Tên bài tập / Môn học
 
 <img width="1080" height="2400" alt="05m-kiem-tra-du-lieu-bat-buoc" src="https://github.com/user-attachments/assets/f9146ede-e0a4-4b78-ba94-0403386c911a" />
 
 
-### 05n-chon-gio-nop
-
-Hộp thoại **Chọn giờ nộp** (TimePicker 24h)
+### Hộp thoại **Chọn giờ nộp** (TimePicker 24h)
 
 <img width="1080" height="2400" alt="05n-chon-gio-nop" src="https://github.com/user-attachments/assets/e0debf19-1cd6-4e8e-b84f-247431ace79d" />
 
