@@ -1,6 +1,6 @@
 ## Lê Đỗ Hoàng Thiện
 ## K59KTP
-## K2354801060699
+## K235480106068
 # Sổ Đầu Bài
 
 ## 1. Giới thiệu dự án
@@ -9,7 +9,7 @@
 
 Ứng dụng được thiết kế theo ngôn ngữ **Material Design 3** với tông màu **Indigo – Violet (xanh dương – tím)** trẻ trung, hỗ trợ tự động chuyển đổi giao diện Sáng / Tối theo hệ thống và sử dụng phông chữ **Be Vietnam Pro** tối ưu dấu tiếng Việt.
 
-**Ý tưởng:** sinh viên thường phải theo dõi rất nhiều bài tập, bài kiểm tra và hạn nộp từ nhiều môn học khác nhau (trên giấy nhắc, nhóm chat, LMS…), dẫn đến dễ quên, nộp muộn hoặc không biết mình đang làm đến đâu. **Sổ Đầu Bài** thay thế cuốn sổ ghi đầu bài bằng một ứng dụng gọn nhẹ, chạy hoàn toàn ngoại tuyến trên điện thoại: ghi nhanh bài tập kèm môn học, hạn nộp, độ ưu tiên và trạng thái; tự nhóm theo *Quá hạn / Hôm nay / Ngày mai / 7 ngày tới / Sau này*; theo dõi tiến độ hoàn thành và vẽ biểu đồ theo môn học để sinh viên luôn biết việc gì cần làm trước. Toàn bộ ứng dụng được tạo ra theo phương pháp **vibe coding**: từ ý tưởng → tinh chỉnh prompt với AI trong Google AI Studio Playground → để **Google AI Studio** (chế độ Build → "Build an Android app") sinh mã nguồn → biên dịch bằng Android Studio và chạy thử thực tế trên máy ảo Android (xem chi tiết từng bước trong [nhatky.md](nhatky.md)).
+**Ý tưởng:** sinh viên thường phải theo dõi rất nhiều bài tập, bài kiểm tra và hạn nộp từ nhiều môn học khác nhau (trên giấy nhắc, nhóm chat, LMS…), dẫn đến dễ quên, nộp muộn hoặc không biết mình đang làm đến đâu. **Sổ Đầu Bài** thay thế cuốn sổ ghi đầu bài bằng một ứng dụng gọn nhẹ, chạy hoàn toàn ngoại tuyến trên điện thoại: ghi nhanh bài tập kèm môn học, hạn nộp, độ ưu tiên và trạng thái; tự nhóm theo *Quá hạn / Hôm nay / Ngày mai / 7 ngày tới / Sau này*; theo dõi tiến độ hoàn thành và vẽ biểu đồ theo môn học để sinh viên luôn biết việc gì cần làm trước. Toàn bộ ứng dụng được tạo ra theo phương pháp **vibe coding**: từ ý tưởng → tinh chỉnh prompt với AI trong Google AI Studio Playground → để **Google AI Studio** (chế độ Build → "Build an Android app") sinh mã nguồn → biên dịch bằng Android Studio và chạy thử thực tế trên máy ảo Android (xem chi tiết từng bước trong (README.md)).
 
 ---
 
