@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Đầu Bài",
+  "description": "Ứng dụng ngoại tuyến quản lý bài tập, hạn nộp và tiến độ học tập dành cho sinh viên Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
